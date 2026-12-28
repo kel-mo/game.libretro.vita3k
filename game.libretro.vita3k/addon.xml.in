@@ -19,5 +19,6 @@
 		<license>GPLv2+</license>
 		<platform>@PLATFORM@</platform>
 		<source>https://github.com/kodi-game/game.libretro.vita3k</source>
+		<summary lang="en_GB">Sony - PlayStation Vita (Vita3K)</summary>
 	</extension>
 </addon>
