@@ -1,0 +1,597 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings version="1">
+	<section id="game.libretro.vita3k">
+		<category id="gpu" label="30001" help="30002">
+			<group id="1">
+				<setting id="vita3k_backend_renderer" type="string" label="30003" help="30004">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30005">auto</option>
+							<option label="30006">Vulkan</option>
+							<option label="30007">OpenGL</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_resolution_multiplier" type="string" label="30008" help="30009">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_anisotropic_filtering" type="string" label="30014" help="30015">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30016">1</option>
+							<option label="30017">2</option>
+							<option label="30018">4</option>
+							<option label="30019">8</option>
+							<option label="30020">16</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_async_pipeline" type="string" label="30021" help="30022">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_compile_overlay" type="string" label="30023">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_memory_mapping" type="string" label="30024" help="30025">
+					<level>0</level>
+					<default>double-buffer</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="30026">double-buffer</option>
+							<option label="30027">external-host</option>
+							<option label="30028">page-table</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_high_accuracy" type="string" label="30029" help="30030">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_disable_surface_sync" type="string" label="30031" help="30032">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_disable_mask_bit" type="string" label="30033" help="30034">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="cpu" label="30035" help="30036">
+			<group id="1">
+				<setting id="vita3k_cpu_opt" type="string" label="30037" help="30038">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="system" label="30039" help="30040">
+			<group id="1">
+				<setting id="vita3k_storage_location" type="string" label="30041" help="30042">
+					<level>0</level>
+					<default>system</default>
+					<constraints>
+						<options>
+							<option label="30043">system</option>
+							<option label="30044">downloads</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_pstv_mode" type="string" label="30045" help="30046">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_modules_mode" type="string" label="30047" help="30048">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30005">0</option>
+							<option label="30049">1</option>
+							<option label="30050">2</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_fps_hack" type="string" label="30051" help="30052">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_sys_button" type="string" label="30053" help="30054">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30055">0</option>
+							<option label="30056">1</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_sys_lang" type="string" label="30057" help="30058">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30059">0</option>
+							<option label="30060">1</option>
+							<option label="30061">2</option>
+							<option label="30062">3</option>
+							<option label="30063">4</option>
+							<option label="30064">5</option>
+							<option label="30065">6</option>
+							<option label="30066">7</option>
+							<option label="30067">8</option>
+							<option label="30068">9</option>
+							<option label="30069">10</option>
+							<option label="30070">11</option>
+							<option label="30071">12</option>
+							<option label="30072">13</option>
+							<option label="30073">14</option>
+							<option label="30074">15</option>
+							<option label="30075">16</option>
+							<option label="30076">17</option>
+							<option label="30077">18</option>
+							<option label="30078">19</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_sys_date_format" type="string" label="30079" help="30080">
+					<level>0</level>
+					<default>2</default>
+					<constraints>
+						<options>
+							<option label="30081">0</option>
+							<option label="30082">1</option>
+							<option label="30083">2</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_sys_time_format" type="string" label="30084" help="30085">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30086">0</option>
+							<option label="30087">1</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_file_loading_delay" type="string" label="30088" help="30089">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30090">0</option>
+							<option label="30091">5</option>
+							<option label="30092">10</option>
+							<option label="30093">15</option>
+							<option label="30094">20</option>
+							<option label="30095">25</option>
+							<option label="30096">30</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="audio" label="30097" help="30098">
+			<group id="1">
+				<setting id="vita3k_audio_volume" type="string" label="30099" help="30100">
+					<level>0</level>
+					<default>100</default>
+					<constraints>
+						<options>
+							<option label="30101">0</option>
+							<option label="30102">10</option>
+							<option label="30103">20</option>
+							<option label="30104">30</option>
+							<option label="30105">40</option>
+							<option label="30106">50</option>
+							<option label="30107">60</option>
+							<option label="30108">70</option>
+							<option label="30109">80</option>
+							<option label="30110">90</option>
+							<option label="30111">100</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_ngs_enable" type="string" label="30112" help="30113">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="network" label="30114" help="30115">
+			<group id="1">
+				<setting id="vita3k_psn_signed_in" type="string" label="30116" help="30117">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_http_enable" type="string" label="30118" help="30119">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_http_timeout_attempts" type="string" label="30120" help="30121">
+					<level>0</level>
+					<default>50</default>
+					<constraints>
+						<options>
+							<option>0</option>
+							<option>5</option>
+							<option>10</option>
+							<option>15</option>
+							<option>20</option>
+							<option>25</option>
+							<option>30</option>
+							<option>35</option>
+							<option>40</option>
+							<option>45</option>
+							<option>50</option>
+							<option>55</option>
+							<option>60</option>
+							<option>65</option>
+							<option>70</option>
+							<option>75</option>
+							<option>80</option>
+							<option>85</option>
+							<option>90</option>
+							<option>95</option>
+							<option>100</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_http_timeout_sleep" type="string" label="30122" help="30123">
+					<level>0</level>
+					<default>100</default>
+					<constraints>
+						<options>
+							<option label="30124">50</option>
+							<option label="30125">100</option>
+							<option label="30126">150</option>
+							<option label="30127">200</option>
+							<option label="30128">250</option>
+							<option label="30129">300</option>
+							<option label="30130">400</option>
+							<option label="30131">500</option>
+							<option label="30132">750</option>
+							<option label="30133">1000</option>
+							<option label="30134">1500</option>
+							<option label="30135">2000</option>
+							<option label="30136">2500</option>
+							<option label="30137">3000</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_http_read_end_attempts" type="string" label="30138" help="30139">
+					<level>0</level>
+					<default>10</default>
+					<constraints>
+						<options>
+							<option>0</option>
+							<option>5</option>
+							<option>10</option>
+							<option>15</option>
+							<option>20</option>
+							<option>25</option>
+							<option>30</option>
+							<option>35</option>
+							<option>40</option>
+							<option>45</option>
+							<option>50</option>
+							<option>55</option>
+							<option>60</option>
+							<option>65</option>
+							<option>70</option>
+							<option>75</option>
+							<option>80</option>
+							<option>85</option>
+							<option>90</option>
+							<option>95</option>
+							<option>100</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_http_read_end_sleep" type="string" label="30140" help="30141">
+					<level>0</level>
+					<default>250</default>
+					<constraints>
+						<options>
+							<option label="30124">50</option>
+							<option label="30125">100</option>
+							<option label="30126">150</option>
+							<option label="30127">200</option>
+							<option label="30128">250</option>
+							<option label="30129">300</option>
+							<option label="30130">400</option>
+							<option label="30131">500</option>
+							<option label="30132">750</option>
+							<option label="30133">1000</option>
+							<option label="30134">1500</option>
+							<option label="30135">2000</option>
+							<option label="30136">2500</option>
+							<option label="30137">3000</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="install" label="30142" help="30143">
+			<group id="1">
+				<setting id="vita3k_pkg_mode" type="string" label="30144" help="30145">
+					<level>0</level>
+					<default>run</default>
+					<constraints>
+						<options>
+							<option label="30146">run</option>
+							<option label="30147">cache</option>
+							<option label="30148">install</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_content_subdirs" type="string" label="30149" help="30150">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="remove" label="30151" help="30152">
+			<group id="1">
+				<setting id="vita3k_remove_user_data" type="string" label="30153" help="30154">
+					<level>0</level>
+					<default>no</default>
+					<constraints>
+						<options>
+							<option label="30155">no</option>
+							<option label="30156">saves</option>
+							<option label="30157">trophies</option>
+							<option label="30158">both</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_storage_limit" type="string" label="30159" help="30160">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="30161">disabled</option>
+							<option label="30162">5</option>
+							<option label="30163">10</option>
+							<option label="30164">20</option>
+							<option label="30165">50</option>
+							<option label="30166">100</option>
+							<option label="30167">200</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="camera" label="30168" help="30169">
+			<group id="1">
+				<setting id="vita3k_front_camera" type="string" label="30170" help="30171">
+					<level>0</level>
+					<default>host</default>
+					<constraints>
+						<options>
+							<option label="30172">host</option>
+							<option label="30173">image</option>
+							<option label="30174">color</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_front_camera_color" type="string" label="30175" help="30176">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30177">0</option>
+							<option label="30178">16777215</option>
+							<option label="30179">8421504</option>
+							<option label="30180">255</option>
+							<option label="30181">65280</option>
+							<option label="30182">16711680</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_back_camera" type="string" label="30183" help="30184">
+					<level>0</level>
+					<default>host</default>
+					<constraints>
+						<options>
+							<option label="30172">host</option>
+							<option label="30173">image</option>
+							<option label="30174">color</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_back_camera_color" type="string" label="30185" help="30186">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30177">0</option>
+							<option label="30178">16777215</option>
+							<option label="30179">8421504</option>
+							<option label="30180">255</option>
+							<option label="30181">65280</option>
+							<option label="30182">16711680</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="trophies" label="30187" help="30188">
+			<group id="1">
+				<setting id="vita3k_trophy_show" type="string" label="30189" help="30190">
+					<level>0</level>
+					<default>all</default>
+					<constraints>
+						<options>
+							<option label="30191">all</option>
+							<option label="30192">earned</option>
+							<option label="30193">unearned</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_trophy_grade" type="string" label="30194" help="30195">
+					<level>0</level>
+					<default>all</default>
+					<constraints>
+						<options>
+							<option label="30191">all</option>
+							<option label="30196">platinum</option>
+							<option label="30197">gold</option>
+							<option label="30198">silver</option>
+							<option label="30199">bronze</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_trophy_hidden" type="string" label="30200" help="30201">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="vita3k_trophy_sort" type="string" label="30202" help="30203">
+					<level>0</level>
+					<default>type</default>
+					<constraints>
+						<options>
+							<option label="30204">type</option>
+							<option label="30205">name</option>
+							<option label="30206">date</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+	</section>
+</settings>

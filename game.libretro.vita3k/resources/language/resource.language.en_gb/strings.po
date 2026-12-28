@@ -1,0 +1,851 @@
+# game.libretro.vita3k language file
+# Addon Name: game.libretro.vita3k
+# Addon id: game.libretro.vita3k
+# Addon Provider: libretro
+msgid ""
+msgstr ""
+"Project-Id-Version: game.libretro.vita3k\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
+"POT-Creation-Date: 2026-12-27 23:49i\n"
+"PO-Revision-Date: 2026-12-27 23:49i\n"
+"Last-Translator: Kodi Translation Team\n"
+"Language-Team: English (United Kingdom) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-vita3k/en_gb/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_gb\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "Addon Summary"
+msgid "Sony - PlayStation Vita (Vita3K)"
+msgstr ""
+
+msgctxt "Addon Description"
+msgid ""
+msgstr ""
+
+# Empty string with ID 30000
+
+msgctxt "#30001"
+msgid "GPU"
+msgstr ""
+
+msgctxt "#30002"
+msgid "Graphics rendering options."
+msgstr ""
+
+msgctxt "#30003"
+msgid "Backend Renderer"
+msgstr ""
+
+msgctxt "#30004"
+msgid "The graphics backend, Vulkan is recommended. Automatic uses the frontend video driver."
+msgstr ""
+
+msgctxt "#30005"
+msgid "Automatic"
+msgstr ""
+
+msgctxt "#30006"
+msgid "Vulkan"
+msgstr ""
+
+msgctxt "#30007"
+msgid "OpenGL"
+msgstr ""
+
+msgctxt "#30008"
+msgid "Internal Resolution Multiplier"
+msgstr ""
+
+msgctxt "#30009"
+msgid "Multiplier for the internal rendering resolution (960x544 base)."
+msgstr ""
+
+msgctxt "#30010"
+msgid "1x (960x544)"
+msgstr ""
+
+msgctxt "#30011"
+msgid "2x (1920x1088)"
+msgstr ""
+
+msgctxt "#30012"
+msgid "3x (2880x1632)"
+msgstr ""
+
+msgctxt "#30013"
+msgid "4x (3840x2176)"
+msgstr ""
+
+msgctxt "#30014"
+msgid "Anisotropic Filtering"
+msgstr ""
+
+msgctxt "#30015"
+msgid "Level of anisotropic texture filtering."
+msgstr ""
+
+msgctxt "#30016"
+msgid "1x (Off)"
+msgstr ""
+
+msgctxt "#30017"
+msgid "2x"
+msgstr ""
+
+msgctxt "#30018"
+msgid "4x"
+msgstr ""
+
+msgctxt "#30019"
+msgid "8x"
+msgstr ""
+
+msgctxt "#30020"
+msgid "16x"
+msgstr ""
+
+msgctxt "#30021"
+msgid "Async Pipeline Compilation (Vulkan)"
+msgstr ""
+
+msgctxt "#30022"
+msgid "Compile shader pipelines asynchronously to reduce stuttering."
+msgstr ""
+
+msgctxt "#30023"
+msgid "Shader Compilation Overlay"
+msgstr ""
+
+msgctxt "#30024"
+msgid "Memory Mapping (Vulkan)"
+msgstr ""
+
+msgctxt "#30025"
+msgid "GPU memory mapping method. Higher methods improve performance but require GPU support."
+msgstr ""
+
+msgctxt "#30026"
+msgid "Double Buffer"
+msgstr ""
+
+msgctxt "#30027"
+msgid "External Host"
+msgstr ""
+
+msgctxt "#30028"
+msgid "Page Table"
+msgstr ""
+
+msgctxt "#30029"
+msgid "High Accuracy Rendering (Vulkan)"
+msgstr ""
+
+msgctxt "#30030"
+msgid "Enable more accurate but slower rendering techniques."
+msgstr ""
+
+msgctxt "#30031"
+msgid "Disable Surface Sync"
+msgstr ""
+
+msgctxt "#30032"
+msgid "GPU memory optimization. May improve performance by 20-40%. A few games read back what the GPU drew and render incorrectly when this is on. Vulkan: used only with Memory Mapping on. OpenGL: not used on Android."
+msgstr ""
+
+msgctxt "#30033"
+msgid "Disable Mask Bit (OpenGL)"
+msgstr ""
+
+msgctxt "#30034"
+msgid "A workaround for a black screen on some AMD integrated GPUs. Some games that use the mask bit then render incorrectly, so leave it off unless necessary."
+msgstr ""
+
+msgctxt "#30035"
+msgid "CPU"
+msgstr ""
+
+msgctxt "#30036"
+msgid "CPU emulation options."
+msgstr ""
+
+msgctxt "#30037"
+msgid "CPU Optimizations (Dynarmic JIT)"
+msgstr ""
+
+msgctxt "#30038"
+msgid "Enable Dynarmic JIT for faster CPU emulation."
+msgstr ""
+
+msgctxt "#30039"
+msgid "System"
+msgstr ""
+
+msgctxt "#30040"
+msgid "System emulation options."
+msgstr ""
+
+msgctxt "#30041"
+msgid "Storage Location"
+msgstr ""
+
+msgctxt "#30042"
+msgid "The vita3k directory is in RetroArch's system or download directory. If the user has the download directory in a remote, larger or faster storage they can switch this to use it. The firmware's .pup files and camera images are still read from system/vita3k."
+msgstr ""
+
+msgctxt "#30043"
+msgid "System Directory"
+msgstr ""
+
+msgctxt "#30044"
+msgid "Download Directory"
+msgstr ""
+
+msgctxt "#30045"
+msgid "PS TV Mode"
+msgstr ""
+
+msgctxt "#30046"
+msgid "Emulate a PlayStation TV instead of a PS Vita."
+msgstr ""
+
+msgctxt "#30047"
+msgid "Modules Mode"
+msgstr ""
+
+msgctxt "#30048"
+msgid "How system modules are loaded. Automatic: the core's own implementation, and the firmware's modules the core knows it needs. Auto & Manual: those, and the ones turned on under Modules. Manual: only the ones turned on under Modules. Automatic is recommended."
+msgstr ""
+
+msgctxt "#30049"
+msgid "Auto & Manual"
+msgstr ""
+
+msgctxt "#30050"
+msgid "Manual"
+msgstr ""
+
+msgctxt "#30051"
+msgid "FPS Hack (30 to 60)"
+msgstr ""
+
+msgctxt "#30052"
+msgid "Attempt to run 30fps-locked games at 60fps. May cause issues."
+msgstr ""
+
+msgctxt "#30053"
+msgid "Confirm Button"
+msgstr ""
+
+msgctxt "#30054"
+msgid "Which button is used for confirm actions."
+msgstr ""
+
+msgctxt "#30055"
+msgid "Circle"
+msgstr ""
+
+msgctxt "#30056"
+msgid "Cross"
+msgstr ""
+
+msgctxt "#30057"
+msgid "System Language"
+msgstr ""
+
+msgctxt "#30058"
+msgid "The console's language, which games use for their text and the system dialogs show. Applies the next time the game is started."
+msgstr ""
+
+msgctxt "#30059"
+msgid "Japanese"
+msgstr ""
+
+msgctxt "#30060"
+msgid "English (United States)"
+msgstr ""
+
+msgctxt "#30061"
+msgid "French"
+msgstr ""
+
+msgctxt "#30062"
+msgid "Spanish"
+msgstr ""
+
+msgctxt "#30063"
+msgid "German"
+msgstr ""
+
+msgctxt "#30064"
+msgid "Italian"
+msgstr ""
+
+msgctxt "#30065"
+msgid "Dutch"
+msgstr ""
+
+msgctxt "#30066"
+msgid "Portuguese (Portugal)"
+msgstr ""
+
+msgctxt "#30067"
+msgid "Russian"
+msgstr ""
+
+msgctxt "#30068"
+msgid "Korean"
+msgstr ""
+
+msgctxt "#30069"
+msgid "Chinese (Traditional)"
+msgstr ""
+
+msgctxt "#30070"
+msgid "Chinese (Simplified)"
+msgstr ""
+
+msgctxt "#30071"
+msgid "Finnish"
+msgstr ""
+
+msgctxt "#30072"
+msgid "Swedish"
+msgstr ""
+
+msgctxt "#30073"
+msgid "Danish"
+msgstr ""
+
+msgctxt "#30074"
+msgid "Norwegian"
+msgstr ""
+
+msgctxt "#30075"
+msgid "Polish"
+msgstr ""
+
+msgctxt "#30076"
+msgid "Portuguese (Brazil)"
+msgstr ""
+
+msgctxt "#30077"
+msgid "English (United Kingdom)"
+msgstr ""
+
+msgctxt "#30078"
+msgid "Turkish"
+msgstr ""
+
+msgctxt "#30079"
+msgid "Date Format"
+msgstr ""
+
+msgctxt "#30080"
+msgid "How the console writes dates, for games and the system dialogs (save data lists, for one). The date and time themselves are the host's. Applies the next time the game is started."
+msgstr ""
+
+msgctxt "#30081"
+msgid "YYYY/MM/DD"
+msgstr ""
+
+msgctxt "#30082"
+msgid "DD/MM/YYYY"
+msgstr ""
+
+msgctxt "#30083"
+msgid "MM/DD/YYYY"
+msgstr ""
+
+msgctxt "#30084"
+msgid "Time Format"
+msgstr ""
+
+msgctxt "#30085"
+msgid "Whether the console shows the time in 12 or 24 hours, for games and the system dialogs. Applies the next time the game is started."
+msgstr ""
+
+msgctxt "#30086"
+msgid "12-Hour"
+msgstr ""
+
+msgctxt "#30087"
+msgid "24-Hour"
+msgstr ""
+
+msgctxt "#30088"
+msgid "File Loading Delay"
+msgstr ""
+
+msgctxt "#30089"
+msgid "Delay in milliseconds for file loading. Helps with timing-sensitive games."
+msgstr ""
+
+msgctxt "#30090"
+msgid "0 ms"
+msgstr ""
+
+msgctxt "#30091"
+msgid "5 ms"
+msgstr ""
+
+msgctxt "#30092"
+msgid "10 ms"
+msgstr ""
+
+msgctxt "#30093"
+msgid "15 ms"
+msgstr ""
+
+msgctxt "#30094"
+msgid "20 ms"
+msgstr ""
+
+msgctxt "#30095"
+msgid "25 ms"
+msgstr ""
+
+msgctxt "#30096"
+msgid "30 ms"
+msgstr ""
+
+msgctxt "#30097"
+msgid "Audio"
+msgstr ""
+
+msgctxt "#30098"
+msgid "Audio output options."
+msgstr ""
+
+msgctxt "#30099"
+msgid "Audio Volume"
+msgstr ""
+
+msgctxt "#30100"
+msgid "Master audio volume level."
+msgstr ""
+
+msgctxt "#30101"
+msgid "0%"
+msgstr ""
+
+msgctxt "#30102"
+msgid "10%"
+msgstr ""
+
+msgctxt "#30103"
+msgid "20%"
+msgstr ""
+
+msgctxt "#30104"
+msgid "30%"
+msgstr ""
+
+msgctxt "#30105"
+msgid "40%"
+msgstr ""
+
+msgctxt "#30106"
+msgid "50%"
+msgstr ""
+
+msgctxt "#30107"
+msgid "60%"
+msgstr ""
+
+msgctxt "#30108"
+msgid "70%"
+msgstr ""
+
+msgctxt "#30109"
+msgid "80%"
+msgstr ""
+
+msgctxt "#30110"
+msgid "90%"
+msgstr ""
+
+msgctxt "#30111"
+msgid "100%"
+msgstr ""
+
+msgctxt "#30112"
+msgid "NGS Audio Engine"
+msgstr ""
+
+msgctxt "#30113"
+msgid "Enable the NGS audio engine for enhanced audio."
+msgstr ""
+
+msgctxt "#30114"
+msgid "Network"
+msgstr ""
+
+msgctxt "#30115"
+msgid "Network options."
+msgstr ""
+
+msgctxt "#30116"
+msgid "PSN Signed In"
+msgstr ""
+
+msgctxt "#30117"
+msgid "Pretend to be signed in to PSN. Required by some games."
+msgstr ""
+
+msgctxt "#30118"
+msgid "HTTP"
+msgstr ""
+
+msgctxt "#30119"
+msgid "Enable HTTP networking support for apps that use it. Applies the next time the game is started."
+msgstr ""
+
+msgctxt "#30120"
+msgid "HTTP Timeout Attempts"
+msgstr ""
+
+msgctxt "#30121"
+msgid "How many times to retry connecting when the server doesn't respond. Could be useful with a very unstable or very slow connection. Applies the next time the game is started."
+msgstr ""
+
+msgctxt "#30122"
+msgid "HTTP Timeout Sleep"
+msgstr ""
+
+msgctxt "#30123"
+msgid "How long to wait between connection retries. Could be useful with a very unstable or very slow connection. Applies the next time the game is started."
+msgstr ""
+
+msgctxt "#30124"
+msgid "50 ms"
+msgstr ""
+
+msgctxt "#30125"
+msgid "100 ms"
+msgstr ""
+
+msgctxt "#30126"
+msgid "150 ms"
+msgstr ""
+
+msgctxt "#30127"
+msgid "200 ms"
+msgstr ""
+
+msgctxt "#30128"
+msgid "250 ms"
+msgstr ""
+
+msgctxt "#30129"
+msgid "300 ms"
+msgstr ""
+
+msgctxt "#30130"
+msgid "400 ms"
+msgstr ""
+
+msgctxt "#30131"
+msgid "500 ms"
+msgstr ""
+
+msgctxt "#30132"
+msgid "750 ms"
+msgstr ""
+
+msgctxt "#30133"
+msgid "1000 ms"
+msgstr ""
+
+msgctxt "#30134"
+msgid "1500 ms"
+msgstr ""
+
+msgctxt "#30135"
+msgid "2000 ms"
+msgstr ""
+
+msgctxt "#30136"
+msgid "2500 ms"
+msgstr ""
+
+msgctxt "#30137"
+msgid "3000 ms"
+msgstr ""
+
+msgctxt "#30138"
+msgid "HTTP Read End Attempts"
+msgstr ""
+
+msgctxt "#30139"
+msgid "How many retries to attempt when there is no more data to read. Lower can improve performance, but can make games unstable with a bad enough connection. Applies the next time the game is started."
+msgstr ""
+
+msgctxt "#30140"
+msgid "HTTP Read End Sleep"
+msgstr ""
+
+msgctxt "#30141"
+msgid "How long to wait between read attempt retries. Lower can improve performance, but can make games unstable with a bad enough connection. Applies the next time the game is started."
+msgstr ""
+
+msgctxt "#30142"
+msgid "Content"
+msgstr ""
+
+msgctxt "#30143"
+msgid "Manage data for a given title, as well as any updates and downloadable content."
+msgstr ""
+
+msgctxt "#30144"
+msgid "Run Mode"
+msgstr ""
+
+msgctxt "#30145"
+msgid "How a title, its updates and downloadable content (DLC) run. Enables updates and DLC in a title's directory by default. They can also load from elsewhere, which installs them whatever the Run Mode.\n\nDirect: Runs directly from the original media.\nDirect with Cache: Same as Direct, but the core caches reads to local storage. This helps performance in certain cases, like when accessing media on a high-latency network share.\nInstalled: Installs the original media when first loaded, and runs it from local storage."
+msgstr ""
+
+msgctxt "#30146"
+msgid "Direct"
+msgstr ""
+
+msgctxt "#30147"
+msgid "Direct with Cache"
+msgstr ""
+
+msgctxt "#30148"
+msgid "Installed"
+msgstr ""
+
+msgctxt "#30149"
+msgid "Include Subdirectories"
+msgstr ""
+
+msgctxt "#30150"
+msgid "ON: Loads updates and DLC in the title's directory and subdirectories.\nOFF: Loads updates and DLC only in the title's directory."
+msgstr ""
+
+msgctxt "#30151"
+msgid "Remove Content"
+msgstr ""
+
+msgctxt "#30152"
+msgid "Selects titles with installed data and caches to delete when the core closes or resets. It does not remove original media."
+msgstr ""
+
+msgctxt "#30153"
+msgid "Delete user saves and trophies of removed titles"
+msgstr ""
+
+msgctxt "#30154"
+msgid "Warning: this setting does not turn off automatically."
+msgstr ""
+
+msgctxt "#30155"
+msgid "No"
+msgstr ""
+
+msgctxt "#30156"
+msgid "Saves only"
+msgstr ""
+
+msgctxt "#30157"
+msgid "Trophies only"
+msgstr ""
+
+msgctxt "#30158"
+msgid "Both"
+msgstr ""
+
+msgctxt "#30159"
+msgid "Storage Limit"
+msgstr ""
+
+msgctxt "#30160"
+msgid "Set the storage limit for all titles. When a new title exceeds this limit, the system automatically removes the least recently played titles, ensuring it never deletes the current title (saves or trophies only if the option to delete them is On)."
+msgstr ""
+
+msgctxt "#30161"
+msgid "Off"
+msgstr ""
+
+msgctxt "#30162"
+msgid "5 GB"
+msgstr ""
+
+msgctxt "#30163"
+msgid "10 GB"
+msgstr ""
+
+msgctxt "#30164"
+msgid "20 GB"
+msgstr ""
+
+msgctxt "#30165"
+msgid "50 GB"
+msgstr ""
+
+msgctxt "#30166"
+msgid "100 GB"
+msgstr ""
+
+msgctxt "#30167"
+msgid "200 GB"
+msgstr ""
+
+msgctxt "#30168"
+msgid "Camera"
+msgstr ""
+
+msgctxt "#30169"
+msgid "What the Vita's front and back cameras see."
+msgstr ""
+
+msgctxt "#30170"
+msgid "Front Camera"
+msgstr ""
+
+msgctxt "#30171"
+msgid "What the Vita's front camera sees. Host Camera: RetroArch's camera (Settings > Privacy > Camera Access has to be on, and a camera driver there for this platform). Image: system/vita3k/camera/front.png or front.jpg. Solid Color: the Front Camera Color. When a source is not available the next one is taken. Applies the next time the game opens the camera."
+msgstr ""
+
+msgctxt "#30172"
+msgid "Host Camera"
+msgstr ""
+
+msgctxt "#30173"
+msgid "Image"
+msgstr ""
+
+msgctxt "#30174"
+msgid "Solid Color"
+msgstr ""
+
+msgctxt "#30175"
+msgid "Front Camera Color"
+msgstr ""
+
+msgctxt "#30176"
+msgid "The colour the front camera shows with Solid Color."
+msgstr ""
+
+msgctxt "#30177"
+msgid "Black"
+msgstr ""
+
+msgctxt "#30178"
+msgid "White"
+msgstr ""
+
+msgctxt "#30179"
+msgid "Gray"
+msgstr ""
+
+msgctxt "#30180"
+msgid "Red"
+msgstr ""
+
+msgctxt "#30181"
+msgid "Green"
+msgstr ""
+
+msgctxt "#30182"
+msgid "Blue"
+msgstr ""
+
+msgctxt "#30183"
+msgid "Back Camera"
+msgstr ""
+
+msgctxt "#30184"
+msgid "What the Vita's back camera sees. Host Camera: RetroArch's camera (Settings > Privacy > Camera Access has to be on, and a camera driver there for this platform). Image: system/vita3k/camera/back.png or back.jpg. Solid Color: the Back Camera Color. When a source is not available the next one is taken. Applies the next time the game opens the camera."
+msgstr ""
+
+msgctxt "#30185"
+msgid "Back Camera Color"
+msgstr ""
+
+msgctxt "#30186"
+msgid "The colour the back camera shows with Solid Color."
+msgstr ""
+
+msgctxt "#30187"
+msgid "Trophies"
+msgstr ""
+
+msgctxt "#30188"
+msgid "The current title's trophies."
+msgstr ""
+
+msgctxt "#30189"
+msgid "Display: Earn Status"
+msgstr ""
+
+msgctxt "#30190"
+msgid "Controls which trophies are displayed by whether or not they have been earned."
+msgstr ""
+
+msgctxt "#30191"
+msgid "All"
+msgstr ""
+
+msgctxt "#30192"
+msgid "Earned"
+msgstr ""
+
+msgctxt "#30193"
+msgid "Not Earned"
+msgstr ""
+
+msgctxt "#30194"
+msgid "Display: Grade"
+msgstr ""
+
+msgctxt "#30195"
+msgid "Controls which trophies are displayed by their grade (Platinum, Gold, Silver or Bronze)."
+msgstr ""
+
+msgctxt "#30196"
+msgid "Platinum"
+msgstr ""
+
+msgctxt "#30197"
+msgid "Gold"
+msgstr ""
+
+msgctxt "#30198"
+msgid "Silver"
+msgstr ""
+
+msgctxt "#30199"
+msgid "Bronze"
+msgstr ""
+
+msgctxt "#30200"
+msgid "Display: Hidden"
+msgstr ""
+
+msgctxt "#30201"
+msgid "Controls the display of hidden trophies."
+msgstr ""
+
+msgctxt "#30202"
+msgid "Sort Method"
+msgstr ""
+
+msgctxt "#30203"
+msgid "Controls how trophies are sorted."
+msgstr ""
+
+msgctxt "#30204"
+msgid "By Grade"
+msgstr ""
+
+msgctxt "#30205"
+msgid "By Name"
+msgstr ""
+
+msgctxt "#30206"
+msgid "By Earn Date"
+msgstr ""
