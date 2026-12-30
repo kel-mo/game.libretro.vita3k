@@ -19,6 +19,10 @@
 		<license>GPLv2+</license>
 		<platform>@PLATFORM@</platform>
 		<source>https://github.com/kodi-game/game.libretro.vita3k</source>
+		<assets>
+			<icon>resources/icon.png</icon>
+		</assets>
 		<summary lang="en_GB">Sony - PlayStation Vita (Vita3K)</summary>
+		<description lang="en_GB">A port of the Vita3K PlayStation Vita emulator to libretro.[CR][CR]Needs the PS Vita system software (PSP2UPDAT.PUP) in the vita3k folder of the system directory.</description>
 	</extension>
 </addon>

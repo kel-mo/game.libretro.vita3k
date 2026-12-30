@@ -21,7 +21,7 @@ msgid "Sony - PlayStation Vita (Vita3K)"
 msgstr ""
 
 msgctxt "Addon Description"
-msgid ""
+msgid "A port of the Vita3K PlayStation Vita emulator to libretro.[CR][CR]Needs the PS Vita system software (PSP2UPDAT.PUP) in the vita3k folder of the system directory."
 msgstr ""
 
 # Empty string with ID 30000
